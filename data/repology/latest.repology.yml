@@ -1,16 +1,89 @@
-- repo: alpine_3_17
-  subrepo: community
+- repo: raspbian_testing
+  subrepo: main
+  srcname: wuzz
+  binnames:
+    - wuzz
+  visiblename: wuzz
+  version: 0.4.0
+  origversion: 0.4.0-2
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - jackdev@mailbox.org
+  categories:
+    - misc
+- repo: scoop
+  subrepo: main
+  binname: wuzz
+  visiblename: wuzz
+  version: 0.5.0
+  origversion: null
+  status: newest
+  licenses:
+    - AGPL-3.0-only
+- repo: termux
   srcname: wuzz
   binname: wuzz
   visiblename: wuzz
   version: 0.5.0
-  origversion: 0.5.0-r15
+  origversion: null
   status: newest
-  summary: Interactive CLI tool for HTTP inspection
+  summary: Interactive command line tool for HTTP inspection
   maintainers:
-    - adam@acj.sh
+    - termux@github
+- repo: nix_stable_25_05
+  srcname: wuzz
+  visiblename: wuzz
+  version: 0.5.0
+  origversion: null
+  status: newest
+  summary: Interactive cli tool for HTTP inspection
+  maintainers:
+    - fallback-mnt-nix@repology
   licenses:
     - AGPL-3.0-only
+- repo: aur
+  srcname: wuzz
+  binname: wuzz
+  visiblename: wuzz
+  version: 0.5.0
+  origversion: 0.5.0-1
+  status: newest
+  summary: Interactive cli tool for HTTP inspection
+  maintainers:
+    - vendion@aur
+  licenses:
+    - AGPL3
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: wuzz
+  binnames:
+    - wuzz
+  visiblename: wuzz
+  version: 0.3.0
+  origversion: 0.3.0-1
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - jackdev@mailbox.org
+  categories:
+    - universe/misc
+- repo: altsisyphus
+  srcname: wuzz
+  binnames:
+    - wuzz
+    - wuzz-debuginfo
+  visiblename: wuzz
+  version: 0.5.0
+  origversion: 0.5.0-alt1
+  status: newest
+  summary: Interactive cli tool for HTTP inspection
+  maintainers:
+    - paksa@altlinux.org
+  licenses:
+    - AGPL-3.0
+  categories:
+    - Other
 - repo: alpine_3_18
   subrepo: community
   srcname: wuzz
@@ -22,17 +95,6 @@
   summary: Interactive CLI tool for HTTP inspection
   maintainers:
     - adam@acj.sh
-  licenses:
-    - AGPL-3.0-only
-- repo: nix_stable_25_11
-  srcname: wuzz
-  visiblename: wuzz
-  version: 0.5.0
-  origversion: null
-  status: newest
-  summary: Interactive cli tool for HTTP inspection
-  maintainers:
-    - fallback-mnt-nix@repology
   licenses:
     - AGPL-3.0-only
 - repo: alpine_3_19
@@ -113,6 +175,19 @@
     - adam@acj.sh
   licenses:
     - AGPL-3.0-only
+- repo: alpine_3_25
+  subrepo: community
+  srcname: wuzz
+  binname: wuzz
+  visiblename: wuzz
+  version: 0.5.0
+  origversion: 0.5.0-r43
+  status: newest
+  summary: Interactive CLI tool for HTTP inspection
+  maintainers:
+    - adam@acj.sh
+  licenses:
+    - AGPL-3.0-only
 - repo: alpine_edge
   subrepo: community
   srcname: wuzz
@@ -142,34 +217,6 @@
     - AGPL-3.0
   categories:
     - Other
-- repo: altsisyphus
-  srcname: wuzz
-  binnames:
-    - wuzz
-    - wuzz-debuginfo
-  visiblename: wuzz
-  version: 0.5.0
-  origversion: 0.5.0-alt1
-  status: newest
-  summary: Interactive cli tool for HTTP inspection
-  maintainers:
-    - paksa@altlinux.org
-  licenses:
-    - AGPL-3.0
-  categories:
-    - Other
-- repo: aur
-  srcname: wuzz
-  binname: wuzz
-  visiblename: wuzz
-  version: 0.5.0
-  origversion: 0.5.0-1
-  status: newest
-  summary: Interactive cli tool for HTTP inspection
-  maintainers:
-    - vendion@aur
-  licenses:
-    - AGPL3
 - repo: aur
   srcname: wuzz-bin
   binname: wuzz-bin
@@ -192,16 +239,6 @@
   summary: Interactive CLI tool for HTTP inspection
   maintainers:
     - endre@aur
-  licenses:
-    - AGPL3
-- repo: blackarch
-  srcname: wuzz
-  binname: wuzz-debug
-  visiblename: wuzz-debug
-  version: v0.5.0.r18.g06eb2a2
-  origversion: 1:v0.5.0.r18.g06eb2a2-1
-  status: outdated
-  summary: Detached debugging symbols for wuzz
   licenses:
     - AGPL3
 - repo: blackarch
@@ -331,7 +368,7 @@
   binname: wuzz
   visiblename: www/wuzz
   version: 0.5.0
-  origversion: 0.5.0_48
+  origversion: 0.5.0_49
   status: newest
   summary: Interactive cli tool for HTTP inspection
   maintainers:
@@ -388,7 +425,7 @@
     - pradeep.chhetri89@gmail.com
   licenses:
     - AGPL-3.0-only
-- repo: nix_stable_25_05
+- repo: nix_stable_25_11
   srcname: wuzz
   visiblename: wuzz
   version: 0.5.0
@@ -400,6 +437,17 @@
   licenses:
     - AGPL-3.0-only
 - repo: nix_stable_26_05
+  srcname: wuzz
+  visiblename: wuzz
+  version: 0.5.0
+  origversion: null
+  status: newest
+  summary: Interactive cli tool for HTTP inspection
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - AGPL-3.0-only
+- repo: nix_stable_26_11
   srcname: wuzz
   visiblename: wuzz
   version: 0.5.0
@@ -436,7 +484,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: wuzz
   binnames:
     - wuzz
@@ -450,7 +498,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: wuzz
   binnames:
     - wuzz
@@ -519,53 +567,6 @@
     - jackdev@mailbox.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: wuzz
-  binnames:
-    - wuzz
-  visiblename: wuzz
-  version: 0.4.0
-  origversion: 0.4.0-2
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - jackdev@mailbox.org
-  categories:
-    - misc
-- repo: scoop
-  subrepo: main
-  binname: wuzz
-  visiblename: wuzz
-  version: 0.5.0
-  origversion: null
-  status: newest
-  licenses:
-    - AGPL-3.0-only
-- repo: termux
-  srcname: wuzz
-  binname: wuzz
-  visiblename: wuzz
-  version: 0.5.0
-  origversion: null
-  status: newest
-  summary: Interactive command line tool for HTTP inspection
-  maintainers:
-    - termux@github
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: wuzz
-  binnames:
-    - wuzz
-  visiblename: wuzz
-  version: 0.3.0
-  origversion: 0.3.0-1
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - jackdev@mailbox.org
-  categories:
-    - universe/misc
 - repo: ubuntu_20_04
   subrepo: focal/universe
   srcname: wuzz
